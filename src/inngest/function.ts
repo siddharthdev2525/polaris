@@ -3,13 +3,13 @@ import { inngest } from "./client";
 import { generateText } from "ai";
 
 export const demoGenerate = inngest.createFunction(
-  { id: "demo-genrate" },
+  { id: "demo-generate" },
   { event: "demo/generate" },
   async ({ step }) => {
     await step.run("generate-text", async () => {
        return await generateText({
-            model: google("gemini-2.0-flash"),
-            prompt: 'Write a vegetarian lasagna recipie for 4 people.',
+            model: google("gemini-2.5-flash"),
+            prompt: 'Write a vegetarian lasagna recipe for 4 people.',
         })
     })
   },

@@ -3,10 +3,10 @@ import { inngest } from "@/inngest/client";
 
 export async function POST() {
     await inngest.send({
-        name: "demo/genrate",
+        name: "demo/generate",
         data: {},
 });
 
-    return Response.json({ stauts: "started" });
+    return Response.json({ status: "started" });
 }
 

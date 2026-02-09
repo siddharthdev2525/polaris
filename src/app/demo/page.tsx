@@ -26,7 +26,7 @@ export default function DemoPage() {
                 {loading ? "Loading..." : "Blocking"} {/* if the page is loading show "Loading..." otherwise "Blocking" */}
             </Button>
              <Button disabled={loading2} onClick={handleBackground}> {/* button disabled while loading the page */}
-                {loading ? "Loading..." : "Background"} {/* if the page is loading show "Loading..." otherwise "Blocking" */}
+                {loading2 ? "Loading..." : "Background"} {/* if the page is loading show "Loading..." otherwise "Blocking" */}
             </Button>
         </div>
     )
